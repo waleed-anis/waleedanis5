@@ -15,20 +15,13 @@ I turn raw data into insights and build ML/DL models that solve real problems.
 
 - 💵 [**Pakistani Banknote Recognition**](https://github.com/waleedanis5/Pakistani-Banknote-Recognition-App): CNN that classifies 7 Pakistani note denominations plus "Not a Currency", **99.75% validation accuracy** (TensorFlow / Keras)
 - 📊 [**Python-Data-Analysis-Journey**](https://github.com/waleedanis5/Python-Data-Analysis-Journey): Python, pandas, SQL and Power BI practice with real messy datasets (cleaning and exploratory analysis)
-- 🤖 [**Learning-AI**](https://github.com/waleedanis5/Learning-AI): machine learning and deep learning notebooks (ML models, ANN and CNN) in Python
+- 🤖 [**ML-DL-NLP-Practice**](https://github.com/waleedanis5/ML-DL-NLP-Practice): hands-on machine learning, deep learning and NLP notebooks in Python (scikit-learn, TensorFlow)
 
-## 🚧 Coming soon
+## 📚 Currently Learning
 
-- **Fruit Freshness Detection**: YOLO based fresh vs rotten detection
-- **House Price Prediction**: machine learning regression model
-- **Walmart Sales Analysis Dashboard**: sales analysis and dashboard
-
-## 📚 Learning
-
-- Advancing towards becoming an advanced Data Scientist
-- Currently strengthening Python, SQL and Power BI through hands-on datasets
+- Strengthening Python, SQL and Power BI through hands-on, real-world datasets
+- Building end-to-end data analysis and ML projects for my portfolio
 
 ## 📫 Let's connect
 
-Open to entry-level Data Analyst / ML roles (remote or Karachi).
-Reach me through my [GitHub profile](https://github.com/waleedanis5).
+Open to entry-level Data Analyst / ML roles (remote or Karachi) and freelance data projects.
