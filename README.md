@@ -9,16 +9,16 @@ I turn raw data into insights and build ML/DL models that solve real problems.
 
 - **Languages & Data:** Python, SQL (PostgreSQL), pandas, NumPy
 - **Visualization & BI:** Power BI, Excel, matplotlib, seaborn
-- **ML / DL:** scikit-learn, ANN, CNN, YOLO
+- **ML / DL:** scikit-learn, ANN, CNN, YOLO, TensorFlow / Keras
 
-## 📂 Featured Repositories
+## 📂 Featured Projects
 
+- 💵 [**Pakistani Banknote Recognition**](https://github.com/waleedanis5/Pakistani-Banknote-Recognition-App): CNN that classifies 7 Pakistani note denominations plus "Not a Currency", **99.75% validation accuracy** (TensorFlow / Keras)
 - 📊 [**Python-Data-Analysis-Journey**](https://github.com/waleedanis5/Python-Data-Analysis-Journey): Python, pandas, SQL and Power BI practice with real messy datasets (cleaning and exploratory analysis)
 - 🤖 [**Learning-AI**](https://github.com/waleedanis5/Learning-AI): machine learning and deep learning notebooks (ML models, ANN and CNN) in Python
 
-## 🚀 Projects (repositories coming soon)
+## 🚧 Coming soon
 
-- **Pakistani Banknote Recognition App**: deep learning based currency recognition
 - **Fruit Freshness Detection**: YOLO based fresh vs rotten detection
 - **House Price Prediction**: machine learning regression model
 - **Walmart Sales Analysis Dashboard**: sales analysis and dashboard
