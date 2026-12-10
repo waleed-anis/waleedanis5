@@ -13,9 +13,10 @@ I turn raw data into insights and build ML/DL models that solve real problems.
 
 ## 📂 Featured Projects
 
-- 💵 [**Pakistani Banknote Recognition**](https://github.com/waleedanis5/Pakistani-Banknote-Recognition-App): CNN that classifies 7 Pakistani note denominations plus "Not a Currency", **99.75% validation accuracy** (TensorFlow / Keras)
-- 📊 [**Python-Data-Analysis-Journey**](https://github.com/waleedanis5/Python-Data-Analysis-Journey): Python, pandas, SQL and Power BI practice with real messy datasets (cleaning and exploratory analysis)
-- 🤖 [**ML-DL-NLP-Practice**](https://github.com/waleedanis5/ML-DL-NLP-Practice): hands-on machine learning, deep learning and NLP notebooks in Python (scikit-learn, TensorFlow)
+- 💵 **[Pakistani Banknote Recognition](https://github.com/waleed-anis/Pakistani-Banknote-Recognition-App)**: CNN that classifies 7 Pakistani note denominations plus "Not a Currency", **99.75% validation accuracy** (TensorFlow / Keras)
+- 🍎 **[Fruit Freshness Detection](https://github.com/waleed-anis/Fruit-Freshness-Detection)**: real-time fresh vs spoiled fruit detection using YOLO and OpenCV
+- 📊 **[Python-Data-Analysis-Journey](https://github.com/waleed-anis/Python-Data-Analysis-Journey)**: Python, pandas, SQL and Power BI practice with real messy datasets (cleaning and exploratory analysis)
+- 🤖 **[ML-DL-NLP-Practice](https://github.com/waleed-anis/ML-DL-NLP-Practice)**: hands-on machine learning, deep learning and NLP notebooks in Python (scikit-learn, TensorFlow)
 
 ## 📚 Currently Learning
 
