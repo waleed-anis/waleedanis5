@@ -1,6 +1,6 @@
 # Hi, I'm Waleed Anis 👋
 
-**Aspiring Data Analyst | Machine Learning & Deep Learning**
+**Aspiring Data Analyst | Machine Learning & Deep Learning**  
 📍 Karachi, Pakistan
 
 I turn raw data into insights and build ML/DL models that solve real problems.
