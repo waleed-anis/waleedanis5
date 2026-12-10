@@ -26,3 +26,6 @@ I turn raw data into insights and build ML/DL models that solve real problems.
 ## 📫 Let's connect
 
 Open to entry-level Data Analyst / ML roles (remote or Karachi) and freelance data projects.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/waleed-anis-4b5b48247/)
+- ✉️ [waleedkhan6000@gmail.com](mailto:waleedkhan6000@gmail.com)
